@@ -47,12 +47,14 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
   && rm -rf /var/lib/apt/lists/*
 
 # --- pi ---
-RUN npm install -g @earendil-works/pi-coding-agent@1.1.0
+RUN npm install -g \
+      @earendil-works/pi-coding-agent@1.1.0 \
+      pi-subagents@0.77.0 \
+  && ln -s "$(npm root -g)/pi-subagents" /opt/pi-subagents
 
 ENV EDITOR=nvim
 
 RUN mkdir -p /home/ubuntu/.pi
-
 
 # --- Agent skills ---
 RUN git clone --depth 1 --branch v1.3.1 \

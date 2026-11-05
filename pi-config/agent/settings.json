@@ -1,4 +1,12 @@
 {
   "defaultProvider": "litellm",
-  "defaultModel": "copilot-gpt-6-1-sol"
+  "defaultModel": "copilot-gpt-6-1-sol",
+  "packages": [
+    "/opt/pi-subagents"
+  ],
+  "subagents": {
+    "defaultThinking": "medium",
+    "maxThinking": "medium",
+    "disableThinking": true
+  }
 }
