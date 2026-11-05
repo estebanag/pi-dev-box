@@ -11,11 +11,11 @@ model_list:
     litellm_params:
       model: github_copilot/gpt-5.6-sol
 
-  - model_name: copilot-gpt-6-sol
+  - model_name: copilot-gpt-6-1-sol
     model_info:
       mode: responses
     litellm_params:
-      model: github_copilot/gpt-6-sol
+      model: github_copilot/gpt-6.1-sol
 
   - model_name: copilot-claude-sonnet-5
     litellm_params:
