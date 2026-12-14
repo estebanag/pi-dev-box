@@ -48,8 +48,8 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
 
 # --- pi ---
 RUN npm install -g \
-      @earendil-works/pi-coding-agent@1.1.0 \
-      pi-subagents@0.77.0 \
+      @earendil-works/pi-coding-agent@1.8.0 \
+      pi-subagents@0.90.0 \
   && ln -s "$(npm root -g)/pi-subagents" /opt/pi-subagents
 
 ENV EDITOR=nvim

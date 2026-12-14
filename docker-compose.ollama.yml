@@ -1,4 +1,4 @@
-x-ollama-image: &ollama-image ollama/ollama:0.40.1
+x-ollama-image: &ollama-image ollama/ollama:0.40.21
 
 services:
   ollama:

@@ -1,4 +1,4 @@
-x-litellm-image: &litellm-image litellm/litellm:1.104.1
+x-litellm-image: &litellm-image litellm/litellm:1.108.25
 
 services:
   litellm:
