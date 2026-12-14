@@ -19,6 +19,7 @@ workspace directory).
 Pull whichever models you want to use:
 ```sh
 docker compose -f docker-compose.ollama.yml --profile pull run --rm ollama-pull pull qwen3.8:27b-mtp-q4_K_M
+docker compose -f docker-compose.ollama.yml --profile pull run --rm ollama-pull pull qwen4:35b-a3b-q4_K_M
 ```
 
 ## 2. Build pi
@@ -107,9 +108,14 @@ cp .env.proxy.example .env.proxy
 ```sh
 docker compose -f docker-compose.proxy.yml -f docker-compose.pi.yml run --rm pi
 ```
-If you need to authenticate your device, see the output of:
+If you need to authenticate your device on GitHub, run:
 ```sh
-docker logs -f litellm
+docker exec -it litellm python3 -c \
+  'from litellm.llms.github_copilot.authenticator import Authenticator; Authenticator().get_access_token()'
+```
+And then restart LiteLLM:
+```sh
+docker restart litellm
 ```
 
 ## 4. Stop and remove containers
