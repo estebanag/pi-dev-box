@@ -6,7 +6,19 @@
       "apiKey": "ollama",
       "models": [
         {
+          "id": "qwen4:35b-a3b-q4_K_M",
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true
+        },
+        {
           "id": "qwen3.8:27b-mtp-q4_K_M",
+          "input": [
+            "text",
+            "image"
+          ],
           "reasoning": true
         }
       ]
